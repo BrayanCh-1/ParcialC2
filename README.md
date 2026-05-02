@@ -3,7 +3,7 @@
 Estudiante:
 - Brayan Audiel Chavarría Romero - SMSS020924
 
-#¿Cómo manejan la conexión a la BD y qué pasa si algunos de los datos son incorrectos? Justifiquen la manera de validación de la conexión.
+## **¿Cómo manejan la conexión a la BD y qué pasa si algunos de los datos son incorrectos? Justifiquen la manera de validación de la conexión.**
 
 En este caso, en el archivo conexion.php se maneja la conexión usando MySQLi de la siguiente manera:
 
@@ -19,7 +19,7 @@ Justificación de la validación: Se usa connect_error porque es la forma nativa
 
 
 
-#¿Cuál es la diferencia entre $_GET y $_POST en PHP? ¿Cuándo es más apropiado usar cada uno? Da un ejemplo real de tu proyecto
+## **¿Cuál es la diferencia entre $_GET y $_POST en PHP? ¿Cuándo es más apropiado usar cada uno? Da un ejemplo real de tu proyecto**
 
 Mientras que en $_GET la información es totalmente visible porque viaja directamente en la URL, en $_POST los datos se mantienen ocultos dentro del cuerpo de la petición. Esto hace que el primer método sea menos seguro al dejar los datos expuestos, a diferencia del segundo que ofrece una mayor protección. En cuanto a la cantidad de información, $_GET tiene un espacio limitado a unos pocos caracteres, mientras que $_POST no tiene un límite real para lo que puedes enviar. Además, el navegador suele guardar los datos de $_GET en su memoria caché, pero ignora y no almacena los que se envían por $_POST
 
@@ -40,7 +40,7 @@ Si usara GET, la contraseña quedaría visible en la barra de direcciones: login
 
 
 
-#Tu app va a usarse en una empresa de la zona oriental. ¿Qué riesgos de seguridad identificas en una app web con BD que maneja datos de los usuarios? ¿Cómo los mitigarían?
+## **Tu app va a usarse en una empresa de la zona oriental. ¿Qué riesgos de seguridad identificas en una app web con BD que maneja datos de los usuarios? ¿Cómo los mitigarían?**
 
 Inyección SQL: Un atacante inserta código SQL malicioso en los campos del formulario. En mi proyecto lo mitigo usando Prepared Statements con prepare() y bind_param() en el archivo registrar.php.
 
@@ -56,7 +56,7 @@ Albgunas mitigaciones adicionales serían el hecho de validar todos los datos de
 
 
 
-Diccionario de datos
+## **Diccionario de datos**
 Tabla: usuarios
 
 | Columna    | Tipo de dato | Límite de caracteres | ¿Es nulo? | Descripción                                                 |
